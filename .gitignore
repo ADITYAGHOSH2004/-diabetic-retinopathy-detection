@@ -1,0 +1,17 @@
+
+# Model checkpoints — too large for GitHub (use Kaggle datasets instead)
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Kaggle internals
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files
+*.csv
+*.zip
+*.tar
+*.gz
